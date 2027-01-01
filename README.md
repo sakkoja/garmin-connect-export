@@ -17,3 +17,7 @@ The default window is 30 calendar days, including today. For a custom range, pas
 The exporter omits GPS fields, account identifiers, and activity IDs by default. Use `--include-gps`, `--include-identifiers`, or `--include-activity-ids` to retain each group independently. The [output specification](garmin_export_spec.md) describes the fields and the sensitive data that can still appear in an export.
 
 Keep personal exports in the ignored `exports/` directory. Git also ignores JSON files elsewhere in the project.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
